@@ -1,0 +1,15 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Base de datos (No queremos subir tus datos de prueba)
+*.db
+*.sqlite3
+
+# Archivos de sistema operativo
+.DS_Store
